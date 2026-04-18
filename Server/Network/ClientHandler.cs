@@ -11,23 +11,23 @@ namespace Server.Network
 {
     public class ClientHandler
     {
-        private readonly Socket _socket;
-        private readonly BookingManager _mgr;
-        private readonly byte[] _buffer = new byte[4096];
+        private readonly Socket socket;
+        private readonly BookingManager mgr;
+        private readonly byte[] buffer = new byte[4096];
 
-        private string _phone;
-        private string _name;
-        private bool _loggedIn;
+        private string phone;
+        private string name;
+        private bool loggedIn;
 
         public ClientHandler(Socket socket, BookingManager mgr)
         {
-            _socket = socket;
-            _mgr = mgr;
+            socket = socket;
+            mgr = mgr;
         }
 
         public void Start()
         {
-            _socket.BeginReceive(_buffer, 0, _buffer.Length,
+            socket.BeginReceive(buffer, 0, buffer.Length,
                 SocketFlags.None, OnReceive, null);
         }
 
@@ -35,21 +35,21 @@ namespace Server.Network
         {
             try
             {
-                int bytes = _socket.EndReceive(ar);
+                int bytes = socket.EndReceive(ar);
                 if (bytes <= 0) { Disconnect(); return; }
 
-                var json = Encoding.UTF8.GetString(_buffer, 0, bytes).Trim();
+                var json = Encoding.UTF8.GetString(buffer, 0, bytes).Trim();
                 var msg = JsonSerializer.Deserialize<Message>(json);
                 var resp = Dispatch(msg);
                 Send(resp);
 
                 // Tiếp tục lắng nghe
-                _socket.BeginReceive(_buffer, 0, _buffer.Length,
+                socket.BeginReceive(buffer, 0, buffer.Length,
                     SocketFlags.None, OnReceive, null);
             }
             catch (Exception ex)
             {
-                Console.WriteLine($"[!] Lỗi: {ex.Message}");
+                Console.WriteLine($"[!] Error: {ex.Message}");
                 Disconnect();
             }
         }
@@ -58,8 +58,8 @@ namespace Server.Network
         {
             var type = Enum.Parse<MessageType>(msg.Type);
 
-            if (type != MessageType.Login && !_loggedIn)
-                return new Message(MessageType.Error, "\"Chưa đăng nhập.\"");
+            if (type != MessageType.Login && !loggedIn)
+                return new Message(MessageType.Error, "\"Chua dang nhap.\"");
 
             return type switch
             {
@@ -69,7 +69,7 @@ namespace Server.Network
                 MessageType.Book => HandleBook(msg),
                 MessageType.Cancel => HandleCancel(msg),
                 MessageType.GetMyBookings => HandleGetMyBookings(),
-                _ => new Message(MessageType.Error, "\"Lệnh không xác định.\"")
+                _ => new Message(MessageType.Error, "\"Lenh khong xac dinh.\"")
             };
         }
 
@@ -80,18 +80,18 @@ namespace Server.Network
             string name = p.GetProperty("Name").GetString();
 
             if (string.IsNullOrWhiteSpace(phone) || string.IsNullOrWhiteSpace(name))
-                return new Message(MessageType.LoginFail, "\"SĐT và Tên không được trống.\"");
+                return new Message(MessageType.LoginFail, "\"So dien thoai va ten khong duoc de trong.\"");
 
-            _phone = phone;
-            _name = name;
-            _loggedIn = true;
-            Console.WriteLine($"[+] Login: {_name} ({_phone})");
-            return new Message(MessageType.LoginOk, $"\"Xin chào, {_name}!\"");
+            phone = phone;
+            name = name;
+            loggedIn = true;
+            Console.WriteLine($"[+] Login: {name} ({phone})");
+            return new Message(MessageType.LoginOk, $"\"Xin chao, {name}!\"");
         }
 
         private Message HandleGetRooms()
         {
-            var rooms = _mgr.GetRooms();
+            var rooms = mgr.GetRooms();
             return new Message(MessageType.RoomList, JsonSerializer.Serialize(rooms));
         }
 
@@ -101,15 +101,15 @@ namespace Server.Network
             string roomId = p.GetProperty("RoomId").GetString();
             string date = p.GetProperty("Date").GetString();
 
-            var slots = _mgr.GetSlots();
+            var slots = mgr.GetSlots();
             var result = new List<object>();
             foreach (var s in slots)
             {
                 result.Add(new
                 {
                     Slot = s,
-                    IsBooked = _mgr.IsSlotBooked(roomId, s.SlotId, date),
-                    BookedBy = _mgr.GetBookedBy(roomId, s.SlotId, date)
+                    IsBooked = mgr.IsSlotBooked(roomId, s.SlotId, date),
+                    BookedBy = mgr.GetBookedBy(roomId, s.SlotId, date)
                 });
             }
             return new Message(MessageType.SlotList, JsonSerializer.Serialize(result));
@@ -122,8 +122,8 @@ namespace Server.Network
             string slotId = p.GetProperty("SlotId").GetString();
             string date = p.GetProperty("Date").GetString();
 
-            var (ok, text, id) = _mgr.Book(roomId, slotId, date, _phone, _name);
-            Console.WriteLine($"[Book] {_name} {roomId}/{slotId}/{date} → {(ok ? "OK" : "FAIL")}");
+            var (ok, text, id) = mgr.Book(roomId, slotId, date, phone, name);
+            Console.WriteLine($"[Book] {name} {roomId}/{slotId}/{date} → {(ok ? "OK" : "FAIL")}");
 
             var result = new { Success = ok, Message = text, BookingId = id };
             return new Message(ok ? MessageType.BookOk : MessageType.BookFail,
@@ -135,15 +135,15 @@ namespace Server.Network
             var p = JsonSerializer.Deserialize<dynamic>(msg.Payload);
             string bookingId = p.GetProperty("BookingId").GetString();
 
-            var (ok, text) = _mgr.Cancel(bookingId, _phone);
-            Console.WriteLine($"[Cancel] {_name} {bookingId} → {(ok ? "OK" : "FAIL")}");
+            var (ok, text) = mgr.Cancel(bookingId, phone);
+            Console.WriteLine($"[Cancel] {name} {bookingId} → {(ok ? "OK" : "FAIL")}");
             return new Message(ok ? MessageType.CancelOk : MessageType.CancelFail,
                 $"\"{text}\"");
         }
 
         private Message HandleGetMyBookings()
         {
-            var list = _mgr.GetMyBookings(_phone);
+            var list = mgr.GetMyBookings(phone);
             return new Message(MessageType.MyBookings, JsonSerializer.Serialize(list));
         }
 
@@ -151,14 +151,14 @@ namespace Server.Network
         {
             var json = JsonSerializer.Serialize(msg);
             var bytes = Encoding.UTF8.GetBytes(json);
-            _socket.Send(bytes);
+            socket.Send(bytes);
         }
 
         private void Disconnect()
         {
-            Console.WriteLine($"[-] Ngắt kết nối: {_phone ?? "unknown"}");
-            try { _socket.Shutdown(SocketShutdown.Both); } catch { }
-            _socket.Close();
+            Console.WriteLine($"[-] Ngat ket noi: {phone ?? "unknown"}");
+            try { socket.Shutdown(SocketShutdown.Both); } catch { }
+            socket.Close();
         }
     }
 }

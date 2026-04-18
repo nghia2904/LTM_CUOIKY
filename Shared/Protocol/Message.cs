@@ -4,7 +4,7 @@ using System.Text;
 
 namespace Shared.Protocol
 {
-    internal class Message
+    public class Message
     {
         public string Type { get; set; }
         public string Payload { get; set; }

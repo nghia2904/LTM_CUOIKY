@@ -7,53 +7,53 @@ namespace Server.Network
 {
     public class SocketServer
     {
-        private readonly int _port;
-        private readonly BookingManager _mgr;
-        private Socket _serverSocket;
+        private readonly int port;
+        private readonly BookingManager mgr;
+        private Socket serverSocket;
 
         public SocketServer(int port, BookingManager mgr)
         {
-            _port = port;
-            _mgr = mgr;
+            port = port;
+            mgr = mgr;
         }
 
         public void Start()
         {
-            _serverSocket = new Socket(AddressFamily.InterNetwork,
+            serverSocket = new Socket(AddressFamily.InterNetwork,
                                        SocketType.Stream,
                                        ProtocolType.Tcp);
 
-            _serverSocket.Bind(new IPEndPoint(IPAddress.Any, _port));
-            _serverSocket.Listen(10);
+            serverSocket.Bind(new IPEndPoint(IPAddress.Any, port));
+            serverSocket.Listen(10);
 
-            Console.WriteLine($"[Server] Đang lắng nghe port {_port}...");
+            Console.WriteLine($"[Server] Dang cho ket noi tu port {port}...");
 
-            _serverSocket.BeginAccept(OnClientAccepted, null);
+            serverSocket.BeginAccept(OnClientAccepted, null);
         }
 
         private void OnClientAccepted(IAsyncResult ar)
         {
             try
             {
-                Socket client = _serverSocket.EndAccept(ar);
-                Console.WriteLine($"[+] Client kết nối: {client.RemoteEndPoint}");
+                Socket client = serverSocket.EndAccept(ar);
+                Console.WriteLine($"[+] Client ket noi: {client.RemoteEndPoint}");
 
-                var handler = new ClientHandler(client, _mgr);
+                var handler = new ClientHandler(client, mgr);
                 handler.Start();
 
                 // Tiếp tục chờ client mới
-                _serverSocket.BeginAccept(OnClientAccepted, null);
+                serverSocket.BeginAccept(OnClientAccepted, null);
             }
             catch (Exception ex)
             {
-                Console.WriteLine($"[!] Lỗi accept: {ex.Message}");
+                Console.WriteLine($"[!] Loi ket noi: {ex.Message}");
             }
         }
 
         public void Stop()
         {
-            try { _serverSocket.Close(); } catch { }
-            Console.WriteLine("[Server] Đã dừng.");
+            try { serverSocket.Close(); } catch { }
+            Console.WriteLine("[Server] Da dung.");
         }
     }
 }

@@ -9,19 +9,19 @@ namespace Server.Services
 {
     public class BookingManager
     {
-        private readonly DataStore _store;
-        private readonly ReaderWriterLockSlim _lock = new();
-        private List<Booking> _bookings;
+        private readonly DataStore store;
+        private readonly ReaderWriterLockSlim _lock = new ReaderWriterLockSlim();
+        private List<Booking> bookings;
 
-        private readonly List<Room> _rooms = new()
+        private readonly List<Room> rooms = new List<Room>()
         {
-            new Room { RoomId = "A101", Name = "Phòng máy A101", Capacity = 30 },
-            new Room { RoomId = "A102", Name = "Phòng máy A102", Capacity = 25 },
-            new Room { RoomId = "B201", Name = "Phòng máy B201", Capacity = 40 },
-            new Room { RoomId = "B202", Name = "Phòng máy B202", Capacity = 35 },
+            new Room { RoomId = "A101", Name = "Phong A101", Capacity = 30 },
+            new Room { RoomId = "A102", Name = "Phong A102", Capacity = 25 },
+            new Room { RoomId = "B201", Name = "Phong B201", Capacity = 40 },
+            new Room { RoomId = "B202", Name = "Phong B202", Capacity = 35 },
         };
 
-        private readonly List<TimeSlot> _slots = new()
+        private readonly List<TimeSlot> _slots = new List<TimeSlot>()
         {
             new TimeSlot { SlotId = "T1", StartTime = "07:00", EndTime = "08:30" },
             new TimeSlot { SlotId = "T2", StartTime = "08:45", EndTime = "10:15" },
@@ -33,11 +33,11 @@ namespace Server.Services
 
         public BookingManager(DataStore store)
         {
-            _store = store;
-            _bookings = _store.LoadBookings();
+            this.store = store;
+            bookings = store.LoadBookings();
         }
 
-        public List<Room> GetRooms() => _rooms;
+        public List<Room> GetRooms() => rooms;
 
         public List<TimeSlot> GetSlots() => _slots;
 
@@ -48,25 +48,25 @@ namespace Server.Services
             _lock.EnterWriteLock();
             try
             {
-                // Kiểm tra slot đã bị đặt chưa
-                bool conflict = _bookings.Any(b =>
+                bool conflict = bookings.Any(b =>
                     b.RoomId == roomId &&
                     b.SlotId == slotId &&
                     b.Date == date);
-                if (conflict)
-                    return (false, "Khung giờ này đã được đặt.", null);
 
-                // Kiểm tra sinh viên đặt trùng slot
-                bool dup = _bookings.Any(b =>
+                if (conflict)
+                    return (false, "Khung gio da duoc dat boi nguoi khac.", null);
+
+                bool dup = bookings.Any(b =>
                     b.StudentPhone == phone &&
                     b.SlotId == slotId &&
                     b.Date == date);
+
                 if (dup)
-                    return (false, "Bạn đã đặt phòng khung giờ này rồi.", null);
+                    return (false, "Ban da dat khung gio nay roi.", null);
 
                 var booking = new Booking
                 {
-                    BookingId = Guid.NewGuid().ToString("N")[..8].ToUpper(),
+                    BookingId = Guid.NewGuid().ToString("N").Substring(0, 8).ToUpper(),
                     RoomId = roomId,
                     SlotId = slotId,
                     Date = date,
@@ -74,11 +74,16 @@ namespace Server.Services
                     StudentName = name,
                     CreatedAt = DateTime.Now
                 };
-                _bookings.Add(booking);
-                _store.SaveBookings(_bookings);
-                return (true, "Đặt phòng thành công!", booking.BookingId);
+
+                bookings.Add(booking);
+                store.SaveBookings(bookings);
+
+                return (true, "dat phong thanh cong!", booking.BookingId);
             }
-            finally { _lock.ExitWriteLock(); }
+            finally
+            {
+                _lock.ExitWriteLock();
+            }
         }
 
         public (bool ok, string msg) Cancel(string bookingId, string phone)
@@ -86,17 +91,23 @@ namespace Server.Services
             _lock.EnterWriteLock();
             try
             {
-                var booking = _bookings.FirstOrDefault(b => b.BookingId == bookingId);
-                if (booking == null)
-                    return (false, "Không tìm thấy booking.");
-                if (booking.StudentPhone != phone)
-                    return (false, "Bạn không có quyền huỷ booking này.");
+                var booking = bookings.FirstOrDefault(b => b.BookingId == bookingId);
 
-                _bookings.Remove(booking);
-                _store.SaveBookings(_bookings);
-                return (true, "Huỷ đặt phòng thành công.");
+                if (booking == null)
+                    return (false, "Khong tim thay booking.");
+
+                if (booking.StudentPhone != phone)
+                    return (false, "Ban khong co quyen huy booking nay.");
+
+                bookings.Remove(booking);
+                store.SaveBookings(bookings);
+
+                return (true, "Huy dat phong thanh cong.");
             }
-            finally { _lock.ExitWriteLock(); }
+            finally
+            {
+                _lock.ExitWriteLock();
+            }
         }
 
         public List<Booking> GetMyBookings(string phone)
@@ -104,12 +115,15 @@ namespace Server.Services
             _lock.EnterReadLock();
             try
             {
-                return _bookings
+                return bookings
                     .Where(b => b.StudentPhone == phone)
                     .OrderBy(b => b.Date)
                     .ToList();
             }
-            finally { _lock.ExitReadLock(); }
+            finally
+            {
+                _lock.ExitReadLock();
+            }
         }
 
         public bool IsSlotBooked(string roomId, string slotId, string date)
@@ -117,12 +131,15 @@ namespace Server.Services
             _lock.EnterReadLock();
             try
             {
-                return _bookings.Any(b =>
+                return bookings.Any(b =>
                     b.RoomId == roomId &&
                     b.SlotId == slotId &&
                     b.Date == date);
             }
-            finally { _lock.ExitReadLock(); }
+            finally
+            {
+                _lock.ExitReadLock();
+            }
         }
 
         public string GetBookedBy(string roomId, string slotId, string date)
@@ -130,12 +147,17 @@ namespace Server.Services
             _lock.EnterReadLock();
             try
             {
-                return _bookings.FirstOrDefault(b =>
+                var booking = bookings.FirstOrDefault(b =>
                     b.RoomId == roomId &&
                     b.SlotId == slotId &&
-                    b.Date == date)?.StudentName;
+                    b.Date == date);
+
+                return booking != null ? booking.StudentName : null;
             }
-            finally { _lock.ExitReadLock(); }
+            finally
+            {
+                _lock.ExitReadLock();
+            }
         }
     }
 }
