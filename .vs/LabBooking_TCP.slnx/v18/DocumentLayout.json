@@ -1,53 +1,77 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\LTM_Final\\LabBooking_TCP\\",
+  "WorkspaceRootPath": "D:\\C#\\LabBooking_TCP\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{22F72E50-B86A-48A6-4252-6FDC98C636E8}|Shared\\Shared.csproj|d:\\ltm_final\\labbooking_tcp\\shared\\protocol\\messagetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{22F72E50-B86A-48A6-4252-6FDC98C636E8}|Shared\\Shared.csproj|solutionrelative:shared\\protocol\\messagetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{22F72E50-B86A-48A6-4252-6FDC98C636E8}|Shared\\Shared.csproj|d:\\ltm_final\\labbooking_tcp\\shared\\protocol\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{22F72E50-B86A-48A6-4252-6FDC98C636E8}|Shared\\Shared.csproj|solutionrelative:shared\\protocol\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{22F72E50-B86A-48A6-4252-6FDC98C636E8}|Shared\\Shared.csproj|d:\\ltm_final\\labbooking_tcp\\shared\\models\\timeslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{22F72E50-B86A-48A6-4252-6FDC98C636E8}|Shared\\Shared.csproj|solutionrelative:shared\\models\\timeslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{22F72E50-B86A-48A6-4252-6FDC98C636E8}|Shared\\Shared.csproj|d:\\ltm_final\\labbooking_tcp\\shared\\models\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{22F72E50-B86A-48A6-4252-6FDC98C636E8}|Shared\\Shared.csproj|solutionrelative:shared\\models\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{22F72E50-B86A-48A6-4252-6FDC98C636E8}|Shared\\Shared.csproj|d:\\ltm_final\\labbooking_tcp\\shared\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{22F72E50-B86A-48A6-4252-6FDC98C636E8}|Shared\\Shared.csproj|solutionrelative:shared\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|d:\\ltm_final\\labbooking_tcp\\server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|solutionrelative:server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|d:\\ltm_final\\labbooking_tcp\\server\\services\\bookingmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|d:\\c#\\labbooking_tcp\\server\\services\\bookingmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|solutionrelative:server\\services\\bookingmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|d:\\ltm_final\\labbooking_tcp\\server\\network\\socketserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|solutionrelative:server\\network\\socketserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AE7EEA74-2FE0-136F-D797-854FD87E022A}|Client\\Client.csproj|d:\\c#\\labbooking_tcp\\client\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE7EEA74-2FE0-136F-D797-854FD87E022A}|Client\\Client.csproj|solutionrelative:client\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|d:\\ltm_final\\labbooking_tcp\\server\\network\\clienthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|solutionrelative:server\\network\\clienthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|d:\\ltm_final\\labbooking_tcp\\server\\data\\datastore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|d:\\c#\\labbooking_tcp\\server\\data\\datastore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|solutionrelative:server\\data\\datastore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AE7EEA74-2FE0-136F-D797-854FD87E022A}|Client\\Client.csproj|d:\\ltm_final\\labbooking_tcp\\client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AE7EEA74-2FE0-136F-D797-854FD87E022A}|Client\\Client.csproj|d:\\c#\\labbooking_tcp\\client\\network\\tcpclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE7EEA74-2FE0-136F-D797-854FD87E022A}|Client\\Client.csproj|solutionrelative:client\\network\\tcpclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|d:\\c#\\labbooking_tcp\\server\\network\\clienthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|solutionrelative:server\\network\\clienthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|d:\\c#\\labbooking_tcp\\server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|solutionrelative:server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22F72E50-B86A-48A6-4252-6FDC98C636E8}|Shared\\Shared.csproj|d:\\c#\\labbooking_tcp\\shared\\protocol\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22F72E50-B86A-48A6-4252-6FDC98C636E8}|Shared\\Shared.csproj|solutionrelative:shared\\protocol\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|d:\\c#\\labbooking_tcp\\server\\network\\socketserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|solutionrelative:server\\network\\socketserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22F72E50-B86A-48A6-4252-6FDC98C636E8}|Shared\\Shared.csproj|d:\\c#\\labbooking_tcp\\shared\\models\\timeslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22F72E50-B86A-48A6-4252-6FDC98C636E8}|Shared\\Shared.csproj|solutionrelative:shared\\models\\timeslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22F72E50-B86A-48A6-4252-6FDC98C636E8}|Shared\\Shared.csproj|d:\\c#\\labbooking_tcp\\shared\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22F72E50-B86A-48A6-4252-6FDC98C636E8}|Shared\\Shared.csproj|solutionrelative:shared\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22F72E50-B86A-48A6-4252-6FDC98C636E8}|Shared\\Shared.csproj|d:\\c#\\labbooking_tcp\\shared\\models\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22F72E50-B86A-48A6-4252-6FDC98C636E8}|Shared\\Shared.csproj|solutionrelative:shared\\models\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22F72E50-B86A-48A6-4252-6FDC98C636E8}|Shared\\Shared.csproj|d:\\c#\\labbooking_tcp\\shared\\protocol\\messagetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22F72E50-B86A-48A6-4252-6FDC98C636E8}|Shared\\Shared.csproj|solutionrelative:shared\\protocol\\messagetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE7EEA74-2FE0-136F-D797-854FD87E022A}|Client\\Client.csproj|D:\\C#\\LabBooking_TCP\\client\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE7EEA74-2FE0-136F-D797-854FD87E022A}|Client\\Client.csproj|solutionrelative:client\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE7EEA74-2FE0-136F-D797-854FD87E022A}|Client\\Client.csproj|d:\\c#\\labbooking_tcp\\client\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE7EEA74-2FE0-136F-D797-854FD87E022A}|Client\\Client.csproj|solutionrelative:client\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE7EEA74-2FE0-136F-D797-854FD87E022A}|Client\\Client.csproj|d:\\c#\\labbooking_tcp\\client\\client.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AE7EEA74-2FE0-136F-D797-854FD87E022A}|Client\\Client.csproj|solutionrelative:client\\client.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE7EEA74-2FE0-136F-D797-854FD87E022A}|Client\\Client.csproj|d:\\c#\\labbooking_tcp\\client\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE7EEA74-2FE0-136F-D797-854FD87E022A}|Client\\Client.csproj|solutionrelative:client\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE7EEA74-2FE0-136F-D797-854FD87E022A}|Client\\Client.csproj|d:\\c#\\labbooking_tcp\\client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AE7EEA74-2FE0-136F-D797-854FD87E022A}|Client\\Client.csproj|solutionrelative:client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5BBB4E85-52CD-4D11-8A86-99CCA933B846}|Client\\Client.csproj|D:\\LTM_Final\\LabBooking_TCP\\client\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{5BBB4E85-52CD-4D11-8A86-99CCA933B846}|Client\\Client.csproj|D:\\C#\\LabBooking_TCP\\client\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{5BBB4E85-52CD-4D11-8A86-99CCA933B846}|Client\\Client.csproj|solutionrelative:client\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
@@ -62,24 +86,128 @@
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Message.cs",
+              "DocumentMoniker": "D:\\C#\\LabBooking_TCP\\Shared\\Protocol\\Message.cs",
+              "RelativeDocumentMoniker": "Shared\\Protocol\\Message.cs",
+              "ToolTip": "D:\\C#\\LabBooking_TCP\\Shared\\Protocol\\Message.cs",
+              "RelativeToolTip": "Shared\\Protocol\\Message.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T09:46:50.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DataStore.cs",
+              "DocumentMoniker": "D:\\C#\\LabBooking_TCP\\Server\\Data\\DataStore.cs",
+              "RelativeDocumentMoniker": "Server\\Data\\DataStore.cs",
+              "ToolTip": "D:\\C#\\LabBooking_TCP\\Server\\Data\\DataStore.cs",
+              "RelativeToolTip": "Server\\Data\\DataStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T11:11:28.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApiService.cs",
+              "DocumentMoniker": "D:\\C#\\LabBooking_TCP\\Client\\Services\\ApiService.cs",
+              "RelativeDocumentMoniker": "Client\\Services\\ApiService.cs",
+              "ToolTip": "D:\\C#\\LabBooking_TCP\\Client\\Services\\ApiService.cs",
+              "RelativeToolTip": "Client\\Services\\ApiService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAADwvxoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T14:22:36.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SocketServer.cs",
+              "DocumentMoniker": "D:\\C#\\LabBooking_TCP\\Server\\Network\\SocketServer.cs",
+              "RelativeDocumentMoniker": "Server\\Network\\SocketServer.cs",
+              "ToolTip": "D:\\C#\\LabBooking_TCP\\Server\\Network\\SocketServer.cs",
+              "RelativeToolTip": "Server\\Network\\SocketServer.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAgwBEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T11:12:28.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TcpClientService.cs",
+              "DocumentMoniker": "D:\\C#\\LabBooking_TCP\\Client\\Network\\TcpClientService.cs",
+              "RelativeDocumentMoniker": "Client\\Network\\TcpClientService.cs",
+              "ToolTip": "D:\\C#\\LabBooking_TCP\\Client\\Network\\TcpClientService.cs",
+              "RelativeToolTip": "Client\\Network\\TcpClientService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T14:21:54.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BookingManager.cs",
+              "DocumentMoniker": "D:\\C#\\LabBooking_TCP\\Server\\Services\\BookingManager.cs",
+              "RelativeDocumentMoniker": "Server\\Services\\BookingManager.cs",
+              "ToolTip": "D:\\C#\\LabBooking_TCP\\Server\\Services\\BookingManager.cs",
+              "RelativeToolTip": "Server\\Services\\BookingManager.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAUwGgAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T11:10:44.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 5,
               "Title": "Program.cs",
-              "DocumentMoniker": "D:\\LTM_Final\\LabBooking_TCP\\Server\\Program.cs",
+              "DocumentMoniker": "D:\\C#\\LabBooking_TCP\\Server\\Program.cs",
               "RelativeDocumentMoniker": "Server\\Program.cs",
-              "ToolTip": "D:\\LTM_Final\\LabBooking_TCP\\Server\\Program.cs",
+              "ToolTip": "D:\\C#\\LabBooking_TCP\\Server\\Program.cs",
               "RelativeToolTip": "Server\\Program.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBEAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAYAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-18T11:07:59.254Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TimeSlot.cs",
+              "DocumentMoniker": "D:\\C#\\LabBooking_TCP\\Shared\\Models\\TimeSlot.cs",
+              "RelativeDocumentMoniker": "Shared\\Models\\TimeSlot.cs",
+              "ToolTip": "D:\\C#\\LabBooking_TCP\\Shared\\Models\\TimeSlot.cs",
+              "RelativeToolTip": "Shared\\Models\\TimeSlot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T09:48:46.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 4,
+              "Title": "ClientHandler.cs",
+              "DocumentMoniker": "D:\\C#\\LabBooking_TCP\\Server\\Network\\ClientHandler.cs",
+              "RelativeDocumentMoniker": "Server\\Network\\ClientHandler.cs",
+              "ToolTip": "D:\\C#\\LabBooking_TCP\\Server\\Network\\ClientHandler.cs",
+              "RelativeToolTip": "Server\\Network\\ClientHandler.cs",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAuwKsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T11:03:04.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "Booking.cs",
-              "DocumentMoniker": "D:\\LTM_Final\\LabBooking_TCP\\Shared\\Models\\Booking.cs",
+              "DocumentMoniker": "D:\\C#\\LabBooking_TCP\\Shared\\Models\\Booking.cs",
               "RelativeDocumentMoniker": "Shared\\Models\\Booking.cs",
-              "ToolTip": "D:\\LTM_Final\\LabBooking_TCP\\Shared\\Models\\Booking.cs",
+              "ToolTip": "D:\\C#\\LabBooking_TCP\\Shared\\Models\\Booking.cs",
               "RelativeToolTip": "Shared\\Models\\Booking.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -88,11 +216,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 10,
               "Title": "Room.cs",
-              "DocumentMoniker": "D:\\LTM_Final\\LabBooking_TCP\\Shared\\Models\\Room.cs",
+              "DocumentMoniker": "D:\\C#\\LabBooking_TCP\\Shared\\Models\\Room.cs",
               "RelativeDocumentMoniker": "Shared\\Models\\Room.cs",
-              "ToolTip": "D:\\LTM_Final\\LabBooking_TCP\\Shared\\Models\\Room.cs",
+              "ToolTip": "D:\\C#\\LabBooking_TCP\\Shared\\Models\\Room.cs",
               "RelativeToolTip": "Shared\\Models\\Room.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -101,116 +229,85 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "TimeSlot.cs",
-              "DocumentMoniker": "D:\\LTM_Final\\LabBooking_TCP\\Shared\\Models\\TimeSlot.cs",
-              "RelativeDocumentMoniker": "Shared\\Models\\TimeSlot.cs",
-              "ToolTip": "D:\\LTM_Final\\LabBooking_TCP\\Shared\\Models\\TimeSlot.cs",
-              "RelativeToolTip": "Shared\\Models\\TimeSlot.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-18T09:48:46.822Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Message.cs",
-              "DocumentMoniker": "D:\\LTM_Final\\LabBooking_TCP\\Shared\\Protocol\\Message.cs",
-              "RelativeDocumentMoniker": "Shared\\Protocol\\Message.cs",
-              "ToolTip": "D:\\LTM_Final\\LabBooking_TCP\\Shared\\Protocol\\Message.cs",
-              "RelativeToolTip": "Shared\\Protocol\\Message.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-18T09:46:50.635Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 11,
               "Title": "MessageType.cs",
-              "DocumentMoniker": "D:\\LTM_Final\\LabBooking_TCP\\Shared\\Protocol\\MessageType.cs",
+              "DocumentMoniker": "D:\\C#\\LabBooking_TCP\\Shared\\Protocol\\MessageType.cs",
               "RelativeDocumentMoniker": "Shared\\Protocol\\MessageType.cs",
-              "ToolTip": "D:\\LTM_Final\\LabBooking_TCP\\Shared\\Protocol\\MessageType.cs",
+              "ToolTip": "D:\\C#\\LabBooking_TCP\\Shared\\Protocol\\MessageType.cs",
               "RelativeToolTip": "Shared\\Protocol\\MessageType.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAwAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-18T09:45:45.848Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "BookingManager.cs",
-              "DocumentMoniker": "D:\\LTM_Final\\LabBooking_TCP\\Server\\Services\\BookingManager.cs",
-              "RelativeDocumentMoniker": "Server\\Services\\BookingManager.cs",
-              "ToolTip": "D:\\LTM_Final\\LabBooking_TCP\\Server\\Services\\BookingManager.cs",
-              "RelativeToolTip": "Server\\Services\\BookingManager.cs",
-              "ViewState": "AgIAAJQAAAAAAAAAAADwv2gAAAA3AAAAAAAAAA==",
+              "DocumentIndex": 13,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\C#\\LabBooking_TCP\\Client\\Form1.cs",
+              "RelativeDocumentMoniker": "Client\\Form1.cs",
+              "ToolTip": "D:\\C#\\LabBooking_TCP\\Client\\Form1.cs",
+              "RelativeToolTip": "Client\\Form1.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAYwDAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-18T11:10:44.242Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-21T13:06:53.561Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "SocketServer.cs",
-              "DocumentMoniker": "D:\\LTM_Final\\LabBooking_TCP\\Server\\Network\\SocketServer.cs",
-              "RelativeDocumentMoniker": "Server\\Network\\SocketServer.cs",
-              "ToolTip": "D:\\LTM_Final\\LabBooking_TCP\\Server\\Network\\SocketServer.cs",
-              "RelativeToolTip": "Server\\Network\\SocketServer.cs",
-              "ViewState": "AgIAACwAAAAAAAAAAAAgwDcAAAAuAAAAAAAAAA==",
+              "DocumentIndex": 12,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\C#\\LabBooking_TCP\\Client\\Form1.cs",
+              "RelativeDocumentMoniker": "Client\\Form1.cs",
+              "ToolTip": "D:\\C#\\LabBooking_TCP\\Client\\Form1.cs [Design]",
+              "RelativeToolTip": "Client\\Form1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-18T11:12:28.154Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-21T12:55:04.028Z",
+              "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "ClientHandler.cs",
-              "DocumentMoniker": "D:\\LTM_Final\\LabBooking_TCP\\Server\\Network\\ClientHandler.cs",
-              "RelativeDocumentMoniker": "Server\\Network\\ClientHandler.cs",
-              "ToolTip": "D:\\LTM_Final\\LabBooking_TCP\\Server\\Network\\ClientHandler.cs",
-              "RelativeToolTip": "Server\\Network\\ClientHandler.cs",
-              "ViewState": "AgIAAJIAAAAAAAAAAAAUwJ4AAAAwAAAAAAAAAA==",
+              "DocumentIndex": 15,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\C#\\LabBooking_TCP\\Client\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Client\\Form1.Designer.cs",
+              "ToolTip": "D:\\C#\\LabBooking_TCP\\Client\\Form1.Designer.cs",
+              "RelativeToolTip": "Client\\Form1.Designer.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwDcAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-18T11:03:04.601Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-21T16:57:17.415Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "DataStore.cs",
-              "DocumentMoniker": "D:\\LTM_Final\\LabBooking_TCP\\Server\\Data\\DataStore.cs",
-              "RelativeDocumentMoniker": "Server\\Data\\DataStore.cs",
-              "ToolTip": "D:\\LTM_Final\\LabBooking_TCP\\Server\\Data\\DataStore.cs",
-              "RelativeToolTip": "Server\\Data\\DataStore.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAYwBIAAABAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-18T11:11:28.567Z",
-              "EditorCaption": ""
+              "DocumentIndex": 14,
+              "Title": "Client.csproj",
+              "DocumentMoniker": "D:\\C#\\LabBooking_TCP\\Client\\Client.csproj",
+              "RelativeDocumentMoniker": "Client\\Client.csproj",
+              "ToolTip": "D:\\C#\\LabBooking_TCP\\Client\\Client.csproj",
+              "RelativeToolTip": "Client\\Client.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-21T14:17:33.405Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 16,
               "Title": "Program.cs",
-              "DocumentMoniker": "D:\\LTM_Final\\LabBooking_TCP\\Client\\Program.cs",
+              "DocumentMoniker": "D:\\C#\\LabBooking_TCP\\Client\\Program.cs",
               "RelativeDocumentMoniker": "Client\\Program.cs",
-              "ToolTip": "D:\\LTM_Final\\LabBooking_TCP\\Client\\Program.cs",
+              "ToolTip": "D:\\C#\\LabBooking_TCP\\Client\\Program.cs",
               "RelativeToolTip": "Client\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-18T16:12:34.524Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-18T16:12:34.524Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 17,
               "Title": "Form1.cs [Design]",
-              "DocumentMoniker": "D:\\LTM_Final\\LabBooking_TCP\\Client\\Form1.cs",
+              "DocumentMoniker": "D:\\C#\\LabBooking_TCP\\Client\\Form1.cs",
               "RelativeDocumentMoniker": "Client\\Form1.cs",
               "ToolTip": "D:\\LTM_Final\\LabBooking_TCP\\Client\\Form1.cs [Design]",
-              "RelativeToolTip": "Client\\Form1.cs [Design]",
+              "RelativeToolTip": "..\\..\\LTM_Final\\LabBooking_TCP\\Client\\Form1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-18T09:39:18.43Z"
             }

@@ -21,8 +21,8 @@ namespace Server.Network
 
         public ClientHandler(Socket socket, BookingManager mgr)
         {
-            socket = socket;
-            mgr = mgr;
+            this.socket = socket;
+            this.mgr = mgr;
         }
 
         public void Start()
@@ -30,7 +30,7 @@ namespace Server.Network
             socket.BeginReceive(buffer, 0, buffer.Length,
                 SocketFlags.None, OnReceive, null);
         }
-
+        private string cache = "";
         private void OnReceive(IAsyncResult ar)
         {
             try
@@ -38,12 +38,19 @@ namespace Server.Network
                 int bytes = socket.EndReceive(ar);
                 if (bytes <= 0) { Disconnect(); return; }
 
-                var json = Encoding.UTF8.GetString(buffer, 0, bytes).Trim();
-                var msg = JsonSerializer.Deserialize<Message>(json);
-                var resp = Dispatch(msg);
-                Send(resp);
+                cache += Encoding.UTF8.GetString(buffer, 0, bytes);
 
-                // Tiếp tục lắng nghe
+                while (cache.Contains("\n"))
+                {
+                    var index = cache.IndexOf("\n");
+                    var json = cache.Substring(0, index).Trim();
+                    cache = cache.Substring(index + 1);
+
+                    var msg = JsonSerializer.Deserialize<Message>(json);
+                    var resp = Dispatch(msg);
+                    Send(resp);
+                }
+
                 socket.BeginReceive(buffer, 0, buffer.Length,
                     SocketFlags.None, OnReceive, null);
             }
@@ -82,8 +89,8 @@ namespace Server.Network
             if (string.IsNullOrWhiteSpace(phone) || string.IsNullOrWhiteSpace(name))
                 return new Message(MessageType.LoginFail, "\"So dien thoai va ten khong duoc de trong.\"");
 
-            phone = phone;
-            name = name;
+            this.phone = phone;
+            this.name = name;
             loggedIn = true;
             Console.WriteLine($"[+] Login: {name} ({phone})");
             return new Message(MessageType.LoginOk, $"\"Xin chao, {name}!\"");
@@ -112,6 +119,7 @@ namespace Server.Network
                     BookedBy = mgr.GetBookedBy(roomId, s.SlotId, date)
                 });
             }
+            Console.WriteLine($"Slots gửi về: {result.Count}");
             return new Message(MessageType.SlotList, JsonSerializer.Serialize(result));
         }
 

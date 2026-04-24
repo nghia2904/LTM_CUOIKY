@@ -21,6 +21,7 @@ namespace Server
             var mgr = new BookingManager(store);
             var server = new SocketServer(port, mgr);
             server.Start();
+            Console.ReadLine();
         }
     }
 }

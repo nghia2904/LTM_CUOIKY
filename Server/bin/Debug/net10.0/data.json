@@ -1,0 +1,20 @@
+[
+  {
+    "BookingId": "4FC69129",
+    "RoomId": "A101",
+    "SlotId": "T2",
+    "Date": "2026-04-22",
+    "StudentPhone": "123456",
+    "StudentName": "kha",
+    "CreatedAt": "2026-04-22T01:11:03.7772033+07:00"
+  },
+  {
+    "BookingId": "E8E6711E",
+    "RoomId": "B201",
+    "SlotId": "T3",
+    "Date": "2026-04-24",
+    "StudentPhone": "12345",
+    "StudentName": "yegehj",
+    "CreatedAt": "2026-04-24T12:23:34.5191265+07:00"
+  }
+]

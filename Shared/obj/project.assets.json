@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\LTM_Final\\LabBooking_TCP\\Shared\\Shared.csproj",
+      "projectUniqueName": "D:\\C#\\LabBooking_TCP\\Shared\\Shared.csproj",
       "projectName": "Shared",
-      "projectPath": "D:\\LTM_Final\\LabBooking_TCP\\Shared\\Shared.csproj",
+      "projectPath": "D:\\C#\\LabBooking_TCP\\Shared\\Shared.csproj",
       "packagesPath": "C:\\Users\\THINKPAD\\.nuget\\packages\\",
-      "outputPath": "D:\\LTM_Final\\LabBooking_TCP\\Shared\\obj\\",
+      "outputPath": "D:\\C#\\LabBooking_TCP\\Shared\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\THINKPAD\\AppData\\Roaming\\NuGet\\NuGet.Config",

@@ -32,11 +32,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\LTM_Final\\LabBooking_TCP\\Client\\Client.csproj",
+      "projectUniqueName": "D:\\C#\\LabBooking_TCP\\Client\\Client.csproj",
       "projectName": "Client",
-      "projectPath": "D:\\LTM_Final\\LabBooking_TCP\\Client\\Client.csproj",
+      "projectPath": "D:\\C#\\LabBooking_TCP\\Client\\Client.csproj",
       "packagesPath": "C:\\Users\\THINKPAD\\.nuget\\packages\\",
-      "outputPath": "D:\\LTM_Final\\LabBooking_TCP\\Client\\obj\\",
+      "outputPath": "D:\\C#\\LabBooking_TCP\\Client\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\THINKPAD\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -54,8 +54,8 @@
           "framework": "net10.0-windows7.0",
           "targetAlias": "net10.0-windows",
           "projectReferences": {
-            "D:\\LTM_Final\\LabBooking_TCP\\Shared\\Shared.csproj": {
-              "projectPath": "D:\\LTM_Final\\LabBooking_TCP\\Shared\\Shared.csproj"
+            "D:\\C#\\LabBooking_TCP\\Shared\\Shared.csproj": {
+              "projectPath": "D:\\C#\\LabBooking_TCP\\Shared\\Shared.csproj"
             }
           }
         }

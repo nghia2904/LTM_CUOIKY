@@ -13,8 +13,8 @@ namespace Server.Network
 
         public SocketServer(int port, BookingManager mgr)
         {
-            port = port;
-            mgr = mgr;
+            this.port = port;
+            this.mgr = mgr;
         }
 
         public void Start()
